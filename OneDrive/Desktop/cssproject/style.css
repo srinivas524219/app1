@@ -1,0 +1,44 @@
+
+/*.container{
+    display:flex;
+    justify-content: start;
+    
+    
+   
+}*/
+section
+{
+    
+    display:flex;
+    justify-content: start;
+    gap:70px;
+    background-color: black;
+    color:white;
+    
+}
+
+h1,p{
+    display: flex;
+    justify-content: center;
+}
+
+.container2{
+    /*background-color: black;*/
+    display:flex;
+    justify-content: center;
+    gap:10px;
+}
+
+.container3{
+    display:flex;
+    justify-content: center;
+   
+}
+.child2{
+    padding:70px;
+}
+button{
+    background-color: blue;
+    color: white;
+    padding:10px;
+}
