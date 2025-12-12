@@ -1,0 +1,131 @@
+/* ---------- GLOBAL PAGE BACKGROUND ---------- */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    /* Vibrant gradient background */
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    background-size: cover;
+    background-position: center;
+}
+
+/* ---------- INPUT + BUTTON ---------- */
+
+label {
+    margin-top: 25px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+input {
+    margin-top: 10px;
+    padding: 12px 18px;
+    border-radius: 12px;
+    border: none;
+
+    /* Glassmorphism input */
+    background: rgba(255, 255, 255, 0.25);
+    color: #000;
+    font-size: 16px;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    outline: none;
+    margin-bottom: 10px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 12px 25px;
+    cursor: pointer;
+    border-radius: 12px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+
+    /* Glass button */
+    background: rgba(255,255,255,0.25);
+    color: #fff;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: rgba(255,255,255,0.4);
+}
+
+/* ---------- WEATHER MAIN CARD ---------- */
+
+#main {
+    margin-top: 30px;
+    width: 90%;
+    max-width: 450px;
+    min-height: 200px;
+
+    /* Glassmorphism card */
+    background: rgba(255,255,255,0.15);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.3);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+
+    color: #ffffff;
+    padding: 20px;
+
+    font-size: 32px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* ---------- RESPONSIVENESS ---------- */
+
+/* Mobile (≤600px) */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+        justify-content: flex-start;
+    }
+
+    #main {
+        width: 100%;
+        font-size: 26px;
+        padding: 25px;
+    }
+
+    input, button {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+/* Desktop (>1000px) */
+@media (min-width: 1000px) {
+    body {
+        justify-content: center;
+    }
+
+    #main {
+        max-width: 550px;
+        padding: 35px;
+        font-size: 40px;
+    }
+
+    input {
+        width: 300px;
+    }
+}
